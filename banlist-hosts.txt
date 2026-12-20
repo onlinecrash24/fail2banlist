@@ -2702,7 +2702,6 @@
 50.6.205.99|froxlor
 50.6.206.244|ubuntu-8gb-fsn1-2
 50.6.206.62|froxlor
-50.6.20.66|pve02
 50.6.206.9|froxlor
 50.6.207.102|froxlor
 50.6.207.102|ubuntu-8gb-fsn1-2
